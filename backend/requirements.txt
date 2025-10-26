@@ -1,0 +1,7 @@
+Flask
+scikit-learn
+nltk
+numpy
+# For advanced models, you would also include:
+# torch OR tensorflow
+# transformers

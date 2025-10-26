@@ -1,0 +1,15 @@
+### Test 1: Predictive Text (POST /predict)
+POST http://127.0.0.1:5000/predict
+Content-Type: application/json
+
+{
+    "last_word": "the"
+}
+
+### Test 2: Autocorrect (POST /autocorrect)
+POST http://127.0.0.1:5000/autocorrect
+Content-Type: application/json
+
+{
+    "word": "wrd"
+}
